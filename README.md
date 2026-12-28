@@ -67,6 +67,13 @@ Functional checks supported by structured checklists, test evidence, and defect 
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 </p>
 
+
+## Certification
+
+**TripleTen — QA Engineer Program**  
+Certificate of Completion · December 28, 2026  
+Certificate ID: `202601QAES0004812`
+
 ## Professional Background
 
 Before specializing in QA, I worked in customer service and airport operations, where accuracy, communication, process compliance, and incident resolution were essential. That experience strengthened my attention to detail and my ability to work in fast-paced environments.
