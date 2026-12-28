@@ -3,9 +3,19 @@
 
 ### QA Engineer in Progress | Software Testing Enthusiast
 
+
 <p align="center">
-  <img src="./github-banner.png" width="100%" alt="Jair - QA Engineer"/>
+  <img src="./Banner%20de%20QA%20Engineer%20al%20atardecer.png" width="100%" alt="Jair - QA Engineer"/>
 </p>
+
+<h1 align="center">Hi, I'm Jair! 👋</h1>
+
+<h3 align="center">QA Engineer | Software Testing & Quality Assurance</h3>
+
+<p align="center">
+  Passionate about software quality, problem-solving, and building reliable digital experiences.
+</p>
+
 
 I'm an aspiring QA Engineer passionate about software quality, problem-solving, and technology. I enjoy exploring how applications work, identifying issues, and ensuring a better user experience.
 
