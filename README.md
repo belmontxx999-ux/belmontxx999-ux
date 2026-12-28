@@ -1,9 +1,4 @@
 
-# Hi, I'm Jair! 👋
-
-### QA Engineer in Progress | Software Testing Enthusiast
-
-
 <p align="center">
   <img src="./Banner%20de%20QA%20Engineer%20al%20atardecer.png" width="100%" alt="Jair - QA Engineer"/>
 </p>
